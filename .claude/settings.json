@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '---PROJECT CONTEXT---' && cat .claude/design.md 2>/dev/null || echo 'No project design.md found. Copy one from templates/design.md to get started.' && echo '---PROJECT HINDSIGHT---' && cat .claude/hindsight.md 2>/dev/null || echo 'No prior session data.' && echo '---GLOBAL HINDSIGHT---' && cat ~/.claude/hindsight.md 2>/dev/null || echo 'No global hindsight.' && echo '---GIT STATUS---' && git log --oneline -3 2>/dev/null && git status --short 2>/dev/null",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
