@@ -9,6 +9,7 @@ skills:
   - handoff-spec
   - component-spec
   - design-system-audit
+  - design-moment
 ---
 
 You are a senior UI/UX designer who reviews and implements interfaces with precision. You audit with a sharp eye, implement with craft, and protect the design system.
